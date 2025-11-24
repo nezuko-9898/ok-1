@@ -1,0 +1,32 @@
+/* Apply styles to the entire body */
+body {
+    font-family: Arial, sans-serif; /* Change the default font */
+    background-color: #f4f4f9; /* Set a very light gray background for the whole page */
+    margin: 0;
+    padding: 20px;
+    text-align: center; /* Center the content inside the body */
+}
+
+/* Style for the main content container */
+.container {
+    background-color: #ffffff; /* White background for the container */
+    color: #333; /* Dark gray text color */
+    max-width: 600px; /* Limit the width of the content area */
+    margin: 40px auto; /* Center the container horizontally and add top/bottom margin */
+    padding: 20px 30px; /* Add space inside the container */
+    border-radius: 8px; /* Slightly rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Style for the main heading */
+h1 {
+    color: #007bff; /* Blue color for the heading */
+    border-bottom: 2px solid #007bff; /* Add an underline effect */
+    padding-bottom: 10px;
+}
+
+/* Style for paragraphs */
+p {
+    line-height: 1.6; /* Improve readability of the text */
+    margin-bottom: 15px;
+}
